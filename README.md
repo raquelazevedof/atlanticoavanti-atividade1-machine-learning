@@ -29,4 +29,4 @@ As respostas não envolvem código — apenas texto explicativo.
 
 ## ✨ Autor  
 **Raquel Azevedo**  
-Atividade desenvolvida como parte do curso *Machine Learning*. |
+Atividade desenvolvida como parte do curso *Machine Learning*.
